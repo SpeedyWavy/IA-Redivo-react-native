@@ -1,6 +1,10 @@
 # Feito por
 Lucas Brulezzi dos Santos
 
+Marina Santos Bessa Macedo
+
+Maria Eduarda Queiroz de Almeida
+
 
 # Sample Snack app
 
