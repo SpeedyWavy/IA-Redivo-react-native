@@ -1,3 +1,8 @@
+// # Feito por
+// Lucas Brulezzi dos Santos
+// Marina Santos Bessa Macedo
+// Maria Eduarda Queiroz de Almeida
+
 import React from "react";
 import { Alert, StyleSheet, Text, TouchableOpacity, View } from "react-native";
 
